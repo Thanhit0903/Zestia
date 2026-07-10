@@ -41,5 +41,35 @@ public class DataInitializer implements CommandLineRunner {
                 log.info("Re-hashed password for KhachHang: {}", kh.getEmail());
             }
         }
+
+        // Thêm danh sách email khách hàng mới do người dùng yêu cầu
+        String[][] newCustomers = {
+            {"khach20@example.com", "Khách hàng 05", "KH005", "0900001005"},
+            {"khach17@example.com", "Khách hàng 06", "KH006", "0900001006"},
+            {"khach07@example.com", "Khách hàng 07", "KH007", "0900001007"},
+            {"khach33@example.com", "Khách hàng 08", "KH008", "0900001008"},
+            {"khach35@example.com", "Khách hàng 09", "KH009", "0900001009"},
+            {"khach21@example.com", "Khách hàng 10", "KH010", "0900001010"},
+            {"khach03@example.com", "Khách hàng 11", "KH011", "0900001011"}
+        };
+
+        for (String[] cust : newCustomers) {
+            String email = cust[0];
+            String name = cust[1];
+            String code = cust[2];
+            String phone = cust[3];
+            if (!khachHangRepo.existsByEmail(email)) {
+                KhachHang kh = KhachHang.builder()
+                        .email(email)
+                        .hoVaTen(name)
+                        .maKhachHang(code)
+                        .soDienThoai(phone)
+                        .matKhau(encoder.encode("123456"))
+                        .ngayTao(java.time.LocalDateTime.now())
+                        .build();
+                khachHangRepo.save(kh);
+                log.info("Đã khởi tạo khách hàng mới tự động: {} - {}", email, name);
+            }
+        }
     }
 }
