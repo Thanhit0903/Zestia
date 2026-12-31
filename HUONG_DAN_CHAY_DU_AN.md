@@ -30,13 +30,13 @@ Nếu mỗi lệnh đều hiện ra phiên bản thì OK.
 ## 2. Clone dự án
 
 ```
-git clone https://github.com/<tên-tài-khoản>/DO_AN_TOT_NGHIEP.git
-cd DO_AN_TOT_NGHIEP
+git clone https://github.com/Thanhit0903/Zestia.git
+cd Zestia
 ```
 
 Thư mục dự án gồm:
 ```
-DO_AN_TOT_NGHIEP/
+Zestia/
 ├── backend/        ← Spring Boot (Java)
 ├── frontend/       ← Vue 3 + Vite
 ├── database/       ← File SQL tạo dữ liệu
@@ -220,7 +220,7 @@ Các tài khoản này có sẵn sau khi nạp file `database/fashion_shop.sql`:
 | Admin | `admin` | `123456` |
 | Nhân viên | `tuannv` | `123456` |
 | Nhân viên POS | `nv_pos` | `123456` |
-| Khách hàng | `khach.demo@zestia.vn` | `123456` |
+| Khách hàng | `minhanh.tran@zestia.vn` | `123456` |
 
 > Có thể đăng nhập bằng **tên đăng nhập** hoặc **email** (`admin@zestia.vn`).
 > Nhân viên chỉ dùng được nghiệp vụ cửa hàng trong ca đã xác nhận và check-in.
