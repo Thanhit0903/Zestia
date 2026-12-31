@@ -87,4 +87,4 @@ GitHub accounts in the commit history: [Bao-Nhung](https://github.com/Bao-Nhung)
 
 ## About this copy
 
-This is a public copy, published with the team's agreement. Private keys, payment accounts and contact details were removed from the full commit history. All customers, employees and orders in the sample data are fictional.
+This is a public copy, published with the team's agreement. Private keys, payment accounts and contact details were removed from the full commit history. In the sample data, real names, phone numbers and email addresses were replaced with made-up ones.
